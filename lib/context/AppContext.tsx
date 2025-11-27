@@ -29,7 +29,7 @@ const AppContext = createContext<AppContextType | undefined>(undefined);
 const defaultUser: User = {
   id: 'doc-cardio-aditi',
   name: 'Dr. Aditi Menon',
-  role: 'cardiologist',
+role: 'doctor',
   mobile: '9812345670',
   password: 'primecare@doc',
   createdAt: '2023-07-14T07:30:00+05:30'
